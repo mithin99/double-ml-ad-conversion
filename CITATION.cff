@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: Estimating the Causal Effect of Ad Exposure using Double Machine Learning
+message: If you use this repository, please cite it as below.
+authors:
+  - family-names: Nehrubabu
+    given-names: Mithin
+date-released: 2026-03-22
+version: 1.0.0
+
+references:
+  - type: conference-paper
+    authors:
+      - family-names: Diemert
+        given-names: Eustache
+      - family-names: Meynet
+        given-names: Julien
+      - family-names: Galland
+        given-names: Pierre
+      - family-names: Lefortier
+        given-names: Damien
+    title: Attribution Modeling Increases Efficiency of Bidding in Display Advertising
+    year: 2017
+    publisher: ACM
